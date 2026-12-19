@@ -31,7 +31,7 @@ build:
     {{ make }} -C cosmic-wallpapers all
     {{ make }} -C cosmic-workspaces-epoch all
     {{ just }} pop-launcher/build-release
-    cd xdg-desktop-portal-cosmic && {{ just }} debug=0
+    cd xdg-desktop-portal-cosmic && {{ just }} build-release
 
 install rootdir="" prefix="/usr/local": build
     {{ just }} rootdir={{rootdir}} prefix={{prefix}} cosmic-applets/install
